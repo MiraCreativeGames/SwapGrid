@@ -1,0 +1,6 @@
+Create a single reference sprite sheet for a polished Chinese night-market mobile physics matching game. Exactly 8 separate matching-game objects laid out in an invisible 4-column, 2-row grid. Leave wide gutters and a generous outer margin. No grid lines, no text, no background objects. Use a solid flat pale cyan key background if true transparency is unavailable. Every sprite must be entirely inside its cell.
+
+Style for all eight: appetizing hand-painted toy-like food, viewed at the same 3/4 overhead angle, warm upper-left key light, delicate toasted highlights, purposeful ingredient texture, thin deep-plum outer edge. Use bold silhouettes, generous forms, and small understated expressions. Each icon must remain recognizable at 48 by 48 pixels and when rotated.
+
+Top row left to right: round takoyaki ball with sauce and a paper tray, glossy red tanghulu skewer with three hawthorns, diagonally placed scored grilled squid, purple grilled eggplant with green stem.
+Bottom row left to right: milk tea cup with visible black pearls, three-color popsicle on a wooden stick, ivory pleated xiaolongbao with a twisted top, round golden egg tart with a clearly flaky crust.

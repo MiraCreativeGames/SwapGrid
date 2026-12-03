@@ -1,0 +1,119 @@
+{
+  "project": "夜市摊翻了",
+  "batch": "visual-v5-revised-concept",
+  "date": "2026-12-03",
+  "status": "partial_approval",
+  "production_ready": false,
+  "watermark_cleanup": {
+    "date": "2026-12-03",
+    "operation": "professional erase on three no-text backgrounds",
+    "result": "no visible AI-generated or WORKBUDDY text in final outputs",
+    "raw_originals": "preserved unchanged"
+  },
+  "generator": {
+    "tool": "WorkBuddy ImageGen",
+    "model": "unknown",
+    "quality": "high",
+    "input_fidelity": "high",
+    "style": "refined 2D casual mobile game illustration",
+    "generation_count": 4,
+    "estimated_credits": "20-40",
+    "references": [
+      "art/incoming/visual-v5/cover-concept-no-text.png",
+      "art/incoming/visual-v5/loading-concept-no-text.png",
+      "art/incoming/visual-v5/home-concept-no-text.png",
+      "art/incoming/cartoon-samples/75-takoyaki.png",
+      "art/incoming/cartoon-samples/1-lemon-tea.png"
+    ]
+  },
+  "assets": [
+    {
+      "path": "cover-concept.png",
+      "role": "cover concept with title",
+      "size": [1200, 1600],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/cover/Revise_this_existing_game_cove_2026-12-03T07-41-19.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "visual_status": "pending_user_approval"
+    },
+    {
+      "path": "cover-concept-no-text.png",
+      "role": "cover background without title",
+      "size": [1200, 1600],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/cover/Revise_this_existing_game_cove_2026-12-03T07-41-19.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "visual_status": "pending_user_approval"
+    },
+    {
+      "path": "loading-concept.png",
+      "role": "loading concept with title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/loading/Revise_this_existing_loading_s_2026-12-03T07-41-53.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "visual_status": "pending_user_approval"
+    },
+    {
+      "path": "loading-concept-no-text.png",
+      "role": "loading background without title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/loading/Revise_this_existing_loading_s_2026-12-03T07-41-53.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "visual_status": "pending_user_approval"
+    },
+    {
+      "path": "home-concept.png",
+      "role": "home concept with title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/home/Correct_the_layout_of_this_hom_2026-12-03T07-48-14.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "visual_status": "layout_failed",
+      "layout_note": "Cart lower body and wheels overlap the challenge/start button zones. User chose not to generate further revisions."
+    },
+    {
+      "path": "home-concept-no-text.png",
+      "role": "home background without title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/home/Correct_the_layout_of_this_hom_2026-12-03T07-48-14.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "visual_status": "layout_failed",
+      "layout_note": "Cart lower body and wheels overlap the challenge/start button zones. User chose not to generate further revisions."
+    },
+    {
+      "path": "title-concept.png",
+      "role": "transparent title concept",
+      "size": [1551, 553],
+      "mode": "RGBA",
+      "source": {"kind": "local typography and vector composite", "font": "Hiragino Sans GB W6", "copied_from": "art/incoming/visual-v5/title-concept.png"},
+      "technical_checks_passed": true,
+      "visual_status": "concept_only",
+      "rights_status": "unknown",
+      "rights_note": "Confirm commercial font license or replace with licensed display lettering before commercial release."
+    }
+  ],
+  "review_files": [
+    "review/current-home.png",
+    "review/current-home-grid.png",
+    "review/contact-sheet.png",
+    "review/mobile-thumbnails.png",
+    "review/cover-studio-card-crop.png",
+    "review/home-layout-check.png",
+    "review/loading-safe-areas.png",
+    "review/title-transparency-check.png"
+  ],
+  "rights": {
+    "ai_content": true,
+    "commercial_terms": "unknown",
+    "usage": "internal concept review only"
+  }
+}

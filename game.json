@@ -1,0 +1,30 @@
+{
+  "id": "7535c5df-5add-4795-aa35-f56f817837c8",
+  "title": "夜市摊翻了",
+  "description": "摊台上的小吃滚成一团，在打烊前找出三份一样的。",
+  "genre": "casual",
+  "style": "anime",
+  "setting": "fantasy",
+  "multiplayer": false,
+  "maxPlayers": 1,
+  "status": "draft",
+  "cover": "cover.webp",
+  "entry": "index.html",
+  "controls": "点小吃放入七格暂存槽，三份同类自动消除。冰袋暂停计时，摊主帮找凑齐一组，打包盒清空暂存栏。",
+  "plays": 0,
+  "likes": 0,
+  "dislikes": 0,
+  "createdAt": "2026-12-02T07:03:45.203Z",
+  "updatedAt": "2026-12-02T07:03:45.203Z",
+  "orientation": "portrait",
+  "i18n": {
+    "zh-CN": {
+      "title": "夜市摊翻了",
+      "description": "摊台上的小吃滚成一团，在打烊前找出三份一样的。",
+      "controls": "点小吃放入七格暂存槽，三份同类自动消除。冰袋暂停计时，摊主帮找凑齐一组，打包盒清空暂存栏。"
+    }
+  },
+  "remixOf": "b77509f9-8af4-4be3-bd6e-1a936b01a855",
+  "source": "mine",
+  "playUrl": "/api/games/b77509f9-8af4-4be3-bd6e-1a936b01a855/play/index.html"
+}

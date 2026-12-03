@@ -1,0 +1,114 @@
+{
+  "project": "夜市摊翻了",
+  "batch": "visual-v5-concept",
+  "date": "2026-12-03",
+  "status": "pending_user_approval",
+  "production_ready": false,
+  "generator": {
+    "tool": "WorkBuddy ImageGen",
+    "model": "unknown",
+    "quality": "high",
+    "input_fidelity": "high",
+    "style": "refined 2D casual mobile game illustration",
+    "references": [
+      "art/incoming/cartoon-samples/75-takoyaki.png",
+      "art/incoming/cartoon-samples/1-lemon-tea.png"
+    ],
+    "requested_sizes": {
+      "cover": "1024x1536",
+      "loading": "1080x1920",
+      "home": "1080x1920"
+    },
+    "raw_sizes": {
+      "cover": "1024x1536",
+      "loading": "1072x1920",
+      "home": "1072x1920"
+    }
+  },
+  "assets": [
+    {
+      "path": "cover-concept.png",
+      "role": "cover concept with title",
+      "size": [1200, 1600],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/cover/Create_a_polished_2D_cartoon_m_2026-12-03T07-14-14.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "cover-concept-no-text.png",
+      "role": "cover background without title",
+      "size": [1200, 1600],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/cover/Create_a_polished_2D_cartoon_m_2026-12-03T07-14-14.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "loading-concept.png",
+      "role": "loading concept with title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/loading/Create_a_polished_2D_cartoon_m_2026-12-03T07-14-45.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "loading-concept-no-text.png",
+      "role": "loading background without title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/loading/Create_a_polished_2D_cartoon_m_2026-12-03T07-14-45.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "home-concept.png",
+      "role": "home concept with title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/home/Create_a_polished_2D_cartoon_m_2026-12-03T07-15-23.png"},
+      "postprocess": ["watermark area reconstruction", "resize", "local title composite"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "home-concept-no-text.png",
+      "role": "home background without title",
+      "size": [1080, 1920],
+      "mode": "RGB",
+      "source": {"kind": "ai-generated concept", "raw": "raw/home/Create_a_polished_2D_cartoon_m_2026-12-03T07-15-23.png"},
+      "postprocess": ["watermark area reconstruction", "resize"],
+      "technical_checks_passed": true,
+      "approval": "pending"
+    },
+    {
+      "path": "title-concept.png",
+      "role": "transparent title concept",
+      "size": [1551, 553],
+      "mode": "RGBA",
+      "source": {"kind": "local typography and vector composite", "font": "Hiragino Sans GB W6"},
+      "postprocess": ["per-glyph rotation", "gradient fill", "outer and inner strokes", "decorative bulbs and food charm"],
+      "technical_checks_passed": true,
+      "approval": "pending",
+      "rights_note": "Confirm font license or replace with licensed display lettering before commercial release."
+    }
+  ],
+  "review_files": [
+    "review/contact-sheet.png",
+    "review/mobile-thumbnails.png",
+    "review/cover-studio-9x16-crop.png",
+    "review/home-safe-areas.png",
+    "review/loading-safe-areas.png",
+    "review/title-transparency-check.png"
+  ],
+  "rights": {
+    "ai_content": true,
+    "commercial_terms": "unknown",
+    "usage": "internal concept review only"
+  }
+}
